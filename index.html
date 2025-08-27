@@ -1,24 +1,280 @@
-<!-- 
-HTML Template for Missions, delete and replace with mission HTML
--->
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
-  <title>Gnius Club</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciudadanía Digital 1: Andrómeda</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
-
 <body>
-  <h1>
-    Playbook HTML Placeholder Template
-  </h1>
-  <p>
-    Replace with actual playbook code.
-  </p>
-  <script src="script.js"></script>
-</body>
 
+    <header>
+        <h1><span class="book-icon">🧑‍💻</span> <strong>Ciudadanía Digital Misión 1:Andrómeda</strong></h1>
+        <div class="header-widgets">
+            <div class="timer-container">
+                <span id="timer">⏱️ 00:00</span>
+                <button id="startStop">Start</button>
+                <button id="reset">Reset</button>
+            </div>
+            <div class="theme-toggle">
+                <i class="fas fa-sun"></i>
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle-input">
+                    <span class="slider round"></span>
+                </label>
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="activity-list">
+            <h2>Actividades</h2>
+            <ul>
+                <li><a href="#activity-0">📝</a></li>
+                <li><a href="#activity-1">1</a></li>
+                <li><a href="#activity-2">2</a></li>
+                <li><a href="#activity-3">3</a></li>
+                <li><a href="#activity-4">4</a></li>
+            </ul>
+
+            <div class="sidebar-info">
+                <p>💡 Cada actividad está cuidadosamente diseñada para involucrar a los estudiantes.</p>
+                <p>⏱️ Se proporcionan estimaciones de tiempo para cada actividad para ayudarle a mantener el rumbo.</p>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+
+            <button id="toggle-dialogues">Mostrar todos los diálogos</button>
+
+            <!-- SECCIÓN "DE UN VISTAZO" (ANTES ACTIVITY-0) -->
+            <div class="activity-card" id="activity-0">
+                <h2><span class="book-icon">📝</span> De un Vistazo: Sesión Gnius</h2>
+                <p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para el facilitador.</p>
+                <div class="overview-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+                                <th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <strong>Objetivos:</strong>
+                                    <ul>
+                                        <li>Analizar cómo construir una identidad digital auténtica y coherente en múltiples plataformas.</li>
+                                        <li>Gestionar la identidad en plataformas como TikTok, Instagram y foros, manteniendo la coherencia de la imagen.</li>
+                                        <li>Identificar incoherencias en publicaciones y perfiles.</li>
+                                        <li>Diferenciar entre un perfil personal y uno profesional.</li>
+                                    </ul>
+                                    <strong>Secuencia de Clase:</strong>
+                                    <ul>
+                                        <li><strong class="tactic-highlight">Recuerdo Relámpago: Verdadero o Falso Exprés</strong></li>
+                                        <li><strong class="tactic-highlight">Conexión Ada</strong></li>
+                                        <li><strong class="tactic-highlight">Challenge Express</strong></li>
+                                        <li><strong class="tactic-highlight">Ticket de Salida / Tweet de Aprendizaje</strong></li>
+                                    </ul>
+                                    <strong>Entregable Clave:</strong>
+                                    <ul>
+                                        <li>"Tweet de Aprendizaje" individual resumiendo el consejo clave sobre coherencia en la identidad digital.</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <strong>Materiales Específicos:</strong>
+                                    <ul>
+                                        <li>Proyector o pantalla interactiva.</li>
+                                        <li>Conexión a internet estable.</li>
+                                        <li>Chat de "Ada" activo y funcionando.</li>
+                                        <li>Presentación de diapositivas.</li>
+                                    </ul>
+                                    <strong>Preparación Previa para ESTA Sesión:</strong>
+                                    <ol>
+                                        <li><strong>Revisión de Misión (Interna):</strong>
+                                            <ul>
+                                                <li>Verificar conexión a internet.</li>
+                                                <li>Asegurar disponibilidad y carga de los dispositivos físicos (ej. tabletas, ordenadores).</li>
+                                                <li>Tener la presentación de diapositivas lista y en orden.</li>
+                                                <li>Probar el chat "Ada" para asegurar su operatividad.</li>
+                                            </ul>
+                                        </li>
+                                        <li><strong>Familiarización:</strong> Revisar el flujo de la sesión, los diálogos sugeridos y los tiempos de cada actividad.</li>
+                                    </ol>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <!-- FIN DE LA SECCIÓN "DE UN VISTAZO" -->
+
+            <div class="activity-card" id="activity-1">
+                <h2>⚡ Actividad 1: Recuerdo Relámpago: Verdadero o Falso Exprés ⏰ 5 minutos</h2>
+                <p>Activar conocimientos previos sobre identidad digital y reputación.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Recuerdo Relámpago: Verdadero o Falso Exprés ⏰ 3 minutos</h3>
+                            <p>Revisar diapositiva 2. Recuerdo Relámpago: Verdadero o Falso Exprés El maestro lanza frases sobre identidad digital. Pulgar arriba si es verdadero, abajo si es falso.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"¡Qué tal, equipo! Bienvenidos a su primera misión oficial de Ciudadanía Digital. Durante este año, estas sesiones serán nuestro laboratorio para convertirnos en usuarios de internet más inteligentes, seguros y éticos. No se trata solo de reglas, se trata de estrategia. Hoy comenzamos con la base de todo: nuestra identidad. Antes de sumergirnos, vamos a activar el conocimiento previo con un pequeño desafío. Pulgar arriba si creen que la siguiente frase es verdadera, pulgar abajo si es falsa. Primera frase: ‘Ser ciudadano digital es solo saber usar redes sociales’. ¿Qué opinan? Piensen bien... Otra más: ‘Lo que comparto en línea puede afectar cómo me ven los demás, tanto ahora como en el futuro’. Respondan con honestidad. No hay respuestas correctas, solo puntos de partida para la increíble exploración que haremos hoy."</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Recuerdo Relámpago ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 3 “Conexión con la nueva misión”. Activar el tema de coherencia de imagen en múltiples plataformas.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Ahora pensemos juntos: ¿Qué creen que implica tener una imagen coherente en distintas redes sociales? Hoy vamos a analizar cómo lo que publicamos en TikTok, Instagram o incluso foros puede construir o debilitar nuestra reputación digital.”</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-2">
+                <h2>⚡ Actividad 2: Conexión Ada ⏰ 20 minutos</h2>
+                <p>Analizar la coherencia entre publicaciones y gestionar identidad en distintas plataformas.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Conexión Ada ⏰ 20 minutos</h3>
+                            <p>Revisar diapositiva 4. Conexión Ada: Misión Andrómeda.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Es momento de conectarse con Ada. Ingresen desde su computadora personal, activen su sesión y escriban <strong><em>Misión Andrómeda</em></strong> cuando Ada lo indique. Ada los guiará por esta exploración de su identidad digital. Observen bien los ejemplos y reflexionen: ¿cómo quieren ser percibidos en línea? Recuerden: cada clic deja huella.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Conexión Ada ⏰ 0 minutos</h3>
+                            <p>Revisar diapositiva 5. Timer 20 min</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-3">
+                <h2>⚡ Actividad 3: Challenge Express ⏰ 10 minutos</h2>
+                <p>Introducir el reto de reflexión colectiva sobre la coherencia digital.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Challenge Express ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 6. Challenge Express: World Café.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Hoy vamos a debatir como expertos digitales. Imaginen dos casos: uno es Mariana, que tiene un perfil en TikTok con coreografías, pero en su perfil de LinkedIn habla como si fuera una ejecutiva de empresa; el otro es Diego, que sube frases motivadoras en Instagram, pero en un foro escribe comentarios hirientes. ¿Cómo perciben eso? ¿Qué impacto tienen estas contradicciones? Cambien de mesa, compartan su análisis y escuchen otras perspectivas.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Challenge Express ⏰ 5 minutos</h3>
+                            <p>Revisar diapositiva 7. Analizar diferencias entre perfil personal y profesional.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Reflexionen con su equipo: ¿qué rasgos tiene un perfil profesional? ¿Cómo se distingue de uno personal? ¿Es posible conservar autenticidad en ambos? Dialoguen con ejemplos reales o cercanos.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Challenge Express ⏰ 1 minutos</h3>
+                            <p>Segunda estación: Analizar ejemplos de incoherencias reales.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“¿Qué contradicciones encontraron en los casos de Mariana y Diego? ¿Creen que esos contrastes restan credibilidad? Piensen cómo afecta eso su reputación digital.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 4: Challenge Express ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 8. Cierre grupal. Cada equipo comparte 1 idea central.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Escuchemos una idea por equipo. ¿Qué descubrieron sobre mantener una identidad coherente en redes? ¿Qué les sorprendió al comparar plataformas?”</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-4">
+                <h2>⚡ Actividad 4: Ticket de Salida / Tweet de Aprendizaje ⏰ 5 minutos</h2>
+                <p>Sintetizar el aprendizaje como consejo clave sobre identidad digital.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Ticket de Salida / Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 9. Escribir una frase tipo tweet + hashtag. Compartir con compañero.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Escriban un tweet con lo que se llevan de esta misión. Puede ser una advertencia, una reflexión o un consejo. Por ejemplo: ‘Lo que subo en una red, me acompaña en todas. #CoherenciaDigital’.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Ticket de Salida / Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Leer el tweet en parejas y comentarlo.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Compartan con alguien su tweet. ¿Qué aprendiste del otro? ¿Coinciden? Escuchar también es aprender.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Ticket de Salida / Tweet de Aprendizaje ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 10. Cierre</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Hoy comenzamos el camino hacia una identidad digital más auténtica y coherente. Lo que han aprendido es la primera pieza para construir una reputación sólida en un mundo que cada vez presta más atención a nuestra huella digital. Recuerden: lo que muestran en línea también comunica quiénes son.
+
+Y por completar esta importante misión, han ganado algo más que conocimiento. Han ganado sus primeros 10 Mon-e. (Pausa para generar expectación). ¿Qué es Mon-e? Es nuestra moneda virtual en Gnius Club. Es nuestro sistema para recompensar su esfuerzo y compromiso. Cada misión de Ciudadanía Digital que completen les dará 10 Mon-e. Y aquí viene lo interesante: ese Mon-e lo podrán canjear por horas de impresión 3D para materializar sus propias ideas.
+
+Pero hay una regla de oro, la más importante de todas: para poder canjear su Mon-e, necesitan demostrar que son ciudadanos digitales responsables. Eso significa que deberán haber completado las 16 misiones de Ciudadanía Digital a lo largo del año. Es nuestra manera de asegurar que los creadores más talentosos sean también los más éticos. Así que felicidades por sus primeros 10 Mon-e, han iniciado su camino. Gracias por su increíble participación hoy."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
 </html>
